@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Book Search</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="search-container">
+        <div class="header-top">
+            <h1>📚 Библиотека</h1>
+            <button class="btn-instruction" onclick="getInstruction()">ℹ️ Инструкция</button>
+        </div>
+
+        <div class="search-type">
+            <label class="type-option">
+                <input type="radio" name="book_type" value="book" checked>
+                <span>📖 Читать</span>
+            </label>
+            <label class="type-option">
+                <input type="radio" name="book_type" value="audio">
+                <span>🎧 Слушать</span>
+            </label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="searchInput" placeholder="Название или автор...">
+            <button onclick="searchBooks()">🔍</button>
+        </div>
+    </div>
+
+    <div id="loader" class="loader" style="display: none;"></div>
+    <div class="book-list" id="bookList">
+        <div class="empty-state">
+            Введите название, чтобы найти электронную или аудиокнигу.
+        </div>
+    </div>
+
+    <script src="script.js?v=2"></script>
+</body>
+</html>
